@@ -1,0 +1,89 @@
+# Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+frontend/node_modules/
+frontend/package-lock.json
+
+# Environment variables
+.env
+.env.local
+.env.production
+frontend/.env.local
+frontend/.env.production
+
+# Build outputs
+dist/
+build/
+out/
+.next/
+frontend/.next/
+frontend/out/
+
+# Hardhat files
+cache/
+artifacts/
+typechain/
+typechain-types/
+
+# Coverage reports
+coverage/
+coverage.json
+.coverage
+
+# AI/ML
+ai-engine/venv/
+ai-engine/__pycache__/
+ai-engine/**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+ai-engine/models/*.h5
+ai-engine/models/*.pkl
+ai-engine/data/*.csv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Testing
+.nyc_output/
+
+# Temporary files
+tmp/
+temp/
+
+# Demo recordings and deployment
+demo-recordings/
+deployment-info.json
+
+# Hackathon-specific files (internal only)
+PITCH_DECK_SLIDES.md
+HACKATHON_*.md
+DEMO_*.md
+PRE_DEMO_STATUS.md
+RECORDING_GUIDE.md
+START_DEMO_HERE.md
+TESTING_REPORT.md
+TESTNET_ISSUE.md
+launch-demo.ps1
+launch.py
+record-demo.js
+record-demo.ps1
+verify-demo.ps1
+GITHUB_SETUP.md

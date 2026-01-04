@@ -1,0 +1,13 @@
+OracleAI Baseline Model
+==================================================
+
+Architecture: LSTM Neural Network
+Input Shape: (60, 7)
+Oracles: BTC, ETH, EUR, GBP, GOLD, OIL, QIE
+Training Samples: 1000
+Epochs: 10
+Final Training Accuracy: 0.6350
+Final Validation Accuracy: 0.5000
+
+Note: This is a baseline model trained on synthetic data.
+For production, retrain with real QIE oracle historical data.
